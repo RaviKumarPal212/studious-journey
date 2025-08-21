@@ -1,0 +1,26 @@
+{
+    "library": {
+        "keywords": ["library", "books", "study"],
+        "answer": "Library is open from 9 AM to 5 PM."
+    },
+    "exam": {
+        "keywords": ["exam", "test", "paper"],
+        "answer": "Next exam will be held in December."
+    },
+    "fees": {
+        "keywords": ["fees", "payment", "pay"],
+        "answer": "You can pay fees online via the college portal."
+    },
+    "admission": {
+        "keywords": ["admission", "apply", "enroll"],
+        "answer": "Admissions start from June every year."
+    },
+     "canteen": {
+        "keywords": ["canteen", "food", "mess"],
+        "answer": "Canteen timing is 10 AM to 6 PM."
+    },
+    "holiday": {
+        "keywords": ["holiday", "vacation", "leave"],
+        "answer": "College will remain closed on all national holidays."
+    }
+}
